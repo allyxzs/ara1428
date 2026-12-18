@@ -1,0 +1,32 @@
+{
+  "planned_eva_min": 360,
+  "systems": [
+    {
+      "name": "oxygen",
+      "level_pct": 92,
+      "rate_pct_per_hour": 11
+    },
+    {
+      "name": "battery",
+      "level_pct": 88,
+      "rate_pct_per_hour": 12
+    },
+    {
+      "name": "coolant_water",
+      "level_pct": 95,
+      "rate_pct_per_hour": 9
+    },
+    {
+      "name": "co2_scrubber",
+      "level_pct": 80,
+      "rate_pct_per_hour": 10
+    },
+    {
+      "name": "comms",
+      "level_pct": 100,
+      "rate_pct_per_hour": 4
+    }
+  ],
+  "suit_pressure_kpa": 29.6,
+  "leak_kpa_per_hour": 0.05
+}
